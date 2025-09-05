@@ -1,0 +1,71 @@
+h1
+{
+    text-align: center;
+    color: rgb(61, 33, 6);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 38px;
+    margin-bottom: 20px;
+    margin-top: auto;
+    padding: 0px;
+    text-shadow: 2px 2px 4px rgba(219, 211, 211, 0.5);
+}
+body
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: bold;
+    font-size: 18px;
+    background-image: url('https://wallpapers.com/images/hd/4k-minimalist-orange-aesthetic-forest-4dy7tgghgni5mwwc.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin-bottom: 100px;
+    padding: -5px;
+}
+form
+{
+width: 294px;
+height: 480px;
+  border: 1px solid rgb(39, 23, 23);
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 14px;
+  padding: 45px;
+  margin: auto;
+  text-align: left;
+  
+}
+button
+{
+    background-color: rgb(150, 87, 29);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+    width: 100%;
+    font-weight: bold;
+}
+button:hover
+{
+    background-color: rgb(177, 143, 102);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+:placeholder-shown
+{
+    color: gray;
+}
+input
+{
+    width: 90%;
+    padding: 7px;
+    margin: 2px 0;
+    box-sizing: border-box;
+    border: 2px solid rgb(75, 38, 3);
+    border-radius: 8px;
+    
+}
